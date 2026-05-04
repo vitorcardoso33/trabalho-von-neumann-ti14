@@ -1,0 +1,19 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="700" fill="#070815"/>
+  <rect x="104" y="138" width="692" height="404" rx="18" fill="#111936" stroke="#19C7FF" stroke-width="4"/>
+  <rect x="148" y="184" width="604" height="118" rx="10" fill="#081022" stroke="#8D5CFF" stroke-width="3"/>
+  <path d="M184 246H312M348 246H476M512 246H640M676 246H716" stroke="#38FFBD" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#19C7FF">
+    <circle cx="190" cy="368" r="22"/><circle cx="278" cy="368" r="22"/><circle cx="366" cy="368" r="22"/>
+    <circle cx="454" cy="368" r="22"/><circle cx="542" cy="368" r="22"/><circle cx="630" cy="368" r="22"/>
+    <circle cx="718" cy="368" r="22"/>
+  </g>
+  <g fill="#8D5CFF">
+    <rect x="168" y="430" width="88" height="46" rx="8"/><rect x="286" y="430" width="88" height="46" rx="8"/>
+    <rect x="404" y="430" width="88" height="46" rx="8"/><rect x="522" y="430" width="88" height="46" rx="8"/>
+    <rect x="640" y="430" width="88" height="46" rx="8"/>
+  </g>
+  <path d="M132 570H768" stroke="#38FFBD" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <text x="450" y="92" text-anchor="middle" fill="#F4F7FB" font-family="Poppins, Arial" font-size="40" font-weight="800">Computação digital inicial</text>
+  <text x="450" y="634" text-anchor="middle" fill="#B9C2D9" font-family="Poppins, Arial" font-size="24">Válvulas, painéis e processamento numérico</text>
+</svg>

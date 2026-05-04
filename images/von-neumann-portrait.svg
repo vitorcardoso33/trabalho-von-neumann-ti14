@@ -1,0 +1,21 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="700" fill="#080A18"/>
+  <circle cx="236" cy="132" r="190" fill="#19C7FF" opacity=".16"/>
+  <circle cx="720" cy="126" r="210" fill="#8D5CFF" opacity=".18"/>
+  <path d="M88 590C210 496 310 448 452 448C594 448 702 496 812 590V700H88V590Z" fill="#101A3B"/>
+  <path d="M333 317C333 242 382 181 452 181C522 181 571 242 571 317C571 405 516 477 452 477C388 477 333 405 333 317Z" fill="#D9E8FF"/>
+  <path d="M340 296C352 220 391 166 456 166C511 166 558 209 569 282C535 242 503 224 451 224C398 224 366 244 340 296Z" fill="#2A2D43"/>
+  <path d="M335 337C315 334 303 350 309 374C315 398 330 407 345 400L335 337Z" fill="#C5D7F2"/>
+  <path d="M569 337C589 334 601 350 595 374C589 398 574 407 559 400L569 337Z" fill="#C5D7F2"/>
+  <path d="M382 455L452 512L522 455L548 512L452 616L356 512L382 455Z" fill="#F5F7FF"/>
+  <path d="M356 512L452 616L548 512C621 530 685 561 744 610V700H160V610C219 561 283 530 356 512Z" fill="#161D46"/>
+  <path d="M452 512L418 552L452 616L486 552L452 512Z" fill="#19C7FF"/>
+  <path d="M384 334C402 320 423 320 441 334" stroke="#101225" stroke-width="10" stroke-linecap="round"/>
+  <path d="M463 334C481 320 502 320 520 334" stroke="#101225" stroke-width="10" stroke-linecap="round"/>
+  <path d="M421 398C443 413 464 413 486 398" stroke="#101225" stroke-width="8" stroke-linecap="round"/>
+  <path d="M116 110H248M116 152H308M116 194H258" stroke="#38FFBD" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M654 118H790M598 160H790M636 202H790" stroke="#19C7FF" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M142 492C218 424 283 389 344 377" stroke="#8D5CFF" stroke-width="5" stroke-dasharray="14 16" opacity=".8"/>
+  <path d="M758 492C682 424 617 389 556 377" stroke="#38FFBD" stroke-width="5" stroke-dasharray="14 16" opacity=".8"/>
+  <text x="450" y="650" text-anchor="middle" fill="#B9C2D9" font-family="Poppins, Arial" font-size="30" font-weight="700">John von Neumann</text>
+</svg>
